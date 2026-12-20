@@ -1,13 +1,18 @@
-<html>
-<body>
-<!--StartFragment--><h1><span>Team Responsibilities</span></h1>
-Member | Responsibility | What to deliver
--- | -- | --
-1 — Environment | Maintain the cybersecurity environment | Working Easy, Medium, Hard, and Switching environments
-2 — DQN | Train and optimize DQN | Trained models, tuning results, and learning curves — Completed
-3 — Evaluation | Evaluate agents and implement baselines | DQN/PPO comparison, reward and security metrics
-4 — PPO & Integration | Train PPO and integrate the final system | PPO models, final agent demonstration, and visualizations
+# Team Responsibilities
 
-<p><strong><span>Shared goal:</span></strong><span> Compare DQN and PPO under identical test conditions and select the best-performing defense policy.</span></p><p><em><span>PPO assignment is a proposed change that the team should confirm.</span></em></p><!--EndFragment-->
-</body>
-</html>
+### Member 1 — Environment
+Maintain and test the Easy, Medium, Hard, and Switching environments.
+
+### Member 2 — DQN ✅ Completed
+DQN training, hyperparameter tuning, trained models, and learning curves.
+
+### Member 3 — Evaluation
+Implement baselines and evaluate DQN and PPO using the same test conditions and security metrics.
+
+### Member 4 — PPO & Integration
+Train PPO, integrate the selected agent, and prepare the final demonstration and visualizations.
+
+### Shared Goal
+Compare DQN and PPO fairly and select the best-performing defense policy.
+
+*PPO assignment is subject to team agreement.*
