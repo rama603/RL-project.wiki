@@ -40,13 +40,6 @@ Completed the DQN training and hyperparameter optimization component for the Ada
 - Timesteps: 1,000,000
 - Seeds: 42, 123, 456
 
-## Next Steps for the Team
-
-- **Member 1:** Maintain and verify the cybersecurity environment.
-- **Member 2:** DQN work completed; provide model and training documentation for integration.
-- **Member 3:** Implement evaluation and baseline comparisons, including robustness testing.
-- **Member 4:** Develop PPO training and support final integration and visualization, subject to team agreement.
-
 ## Important Notes
 
 - Training performance is not a substitute for independent policy evaluation.
